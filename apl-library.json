@@ -1,0 +1,20 @@
+{
+  "name": "naptha_automcp",
+  "package": "naptha-automcp",
+  "version": "1.0.0",
+  "title": "مكتبة naptha_automcp — مكتبة automcp للغة APL للغة APL",
+  "description": "مكتبة automcp للغة APL. كلمات عربية للغة APL تلف حزمة automcp.",
+  "entry": "naptha_automcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "naptha-automcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "naptha_automcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-naptha_automcp"
+}
