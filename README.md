@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة naptha_automcp للغة APL
 
 مكتبة automcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `automcp`.
